@@ -3,6 +3,7 @@ using DatabaseUtility.Models;
 using DatabaseUtility.Services;
 using DatabaseUtility.Utility;
 using ReactiveUI;
+using ReactiveUI.Binding;
 using ReactiveUI.SourceGenerators;
 using Splat;
 

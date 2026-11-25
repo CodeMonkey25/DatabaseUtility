@@ -7,6 +7,7 @@ using DatabaseUtility.Services;
 using DatabaseUtility.Utility;
 using DynamicData;
 using ReactiveUI;
+using ReactiveUI.Binding;
 using ReactiveUI.SourceGenerators;
 using Splat;
 

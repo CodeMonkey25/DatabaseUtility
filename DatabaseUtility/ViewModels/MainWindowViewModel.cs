@@ -2,6 +2,7 @@
 using System.Reactive.Linq;
 using DatabaseUtility.Utility;
 using ReactiveUI;
+using ReactiveUI.Binding;
 using ReactiveUI.SourceGenerators;
 using Splat;
 
